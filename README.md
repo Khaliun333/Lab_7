@@ -17,3 +17,9 @@ Git, GitHub, repository, clone, commit, push, pull, remote repository, local rep
 4.Өөрчлөлтүүдийг GitHub рүү git push ашиглан илгээх
 
 5.GitHub дээрх шинэ өөрчлөлтийг git pull ашиглан татах
+
+## 4. Хэрэглэх программ хангамж 
+1. Git
+2. Git bash
+3. Github account
+4. Internet
